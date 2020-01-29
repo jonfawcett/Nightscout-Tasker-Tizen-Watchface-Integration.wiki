@@ -82,3 +82,26 @@ Features:
 - Graph with colors for high, low, in-range, target range line, 30 min Loop prediction (purple dot). Minutes since last reading on graph. This is clickable to run the task immediately if needed.
 - Hour changes colors based on uploader/Loop battery percentage
 - Top ring of text for IOB, COB, Temp Basal, and Override
+
+## [Loop Nightscout Segmented Gauges](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-segmented-gauges.watch)
+
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSegmentedGauges.jpg" width="200"><img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSegmentedGauges2.jpg" width="200">
+
+Features:
+- 2 Screen face to change the 4 small gauges
+- BG number with trend arrow
+- Large color-changing side gauge for current BG
+- Text for current override
+
+Gauges from left to right
+Screen 1:
+- Color changing Loop Battery %
+- Color changing Minutes since last reading
+- Color changing 30 minute prediction
+- Color changing Delta
+
+Screen 2
+- Temp Basal
+- IOB
+- COB
+- Same Delta as screen1
