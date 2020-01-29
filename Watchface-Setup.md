@@ -112,7 +112,7 @@ Screen 2
 
 This is an identical face as the other but with the segments removed to present a cleaner look
 
-## [Loop Nightscout Gauges](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-side-gauges.watch)
+## [Loop Side Gauges](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-side-gauges.watch)
 
 <img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSideGauges.jpg" height="250">
 
