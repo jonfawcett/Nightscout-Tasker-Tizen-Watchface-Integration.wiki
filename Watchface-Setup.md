@@ -1,4 +1,51 @@
 I have many pre-made watchfaces you can download and begin using immediately. Read the Variables and Customization sections for instructions on how to edit these faces or create your own.
 
-### Most of my faces have full functionality for Loop. If you do not use Loop, you may need to edit the face after downloading to remove these extra items. See the Customization section for instructions.
+#### My faces have full functionality for Loop. If you do not use Loop, you may need to edit the face after downloading to remove these extra items. See the Customization section for instructions.
 
+#### Most of my faces use variables in the watch face to control things like colors, dot size, high/low values, etc. See the Customization section for instructions.
+
+## To use any of these watch faces
+1. From your phone, long-press the watch name below to download.
+2. In the My Watches section of the watchmaker app, click the 3-dot menu and select import to import the downloaded face. 
+3. While viewing the face in Watchmaker, click the Green send to watch button.
+
+## [Loop Gradient Rings](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-gradient-rings.watch)
+
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopGradientRings.jpg" width="200">
+
+Features:
+- BG number with rotating large indicator ring (large gradient side ring)
+- Graph with colors for high, low, in-range, target range line, 30 min Loop prediction (purple dot). Minutes since last reading on graph. This is clickable to run the task immediately if needed.
+- Delta number with rotating indicator ring (gradient small ring), Trend with rotating arrow that changes to 2 arrows for fast changing
+- IOB with number and rotating indicator ring (blue ring). Omnipod icon fills up blue based on current running basal
+- COB with number and rotating indicator ring (purple ring). Apple fills up with purple based on COB
+- Current Override - shown at the bottom as ~ if no running override.
+- Uploader (aka Loop phone) color changing battery indicator
+
+## [Loop Graph 1](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-graph-1.watch)
+
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopGraph1.jpg" width="200">
+
+Features:
+- BG number
+- Graph with colors for high, low, in-range, target range line, 30 min Loop prediction (purple dot). Minutes since last reading on graph. This is clickable to run the task immediately if needed.
+- Delta number
+- Trend arrow that changes color based on the delta and changes to 2 arrows for fast changing
+- Top simple text with IOB (I:), Current Temp Basal (B:), and COB (C:)
+- Current Override - shown at the bottom as ~ if no running override.
+- Uploader (aka Loop phone) battery percentage
+
+## [Loop Icons](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/LoopIcons.watch)
+
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopIcons.jpg" width="200">
+
+Features:
+- BG number
+- Graph with colors for high, low, in-range, target range line, 30 min Loop prediction (purple dot). Minutes since last reading on graph. This is clickable to run the task immediately if needed.
+- Clickable ring of icons to display the value for the clicked item (shown as -2 Delta clicked in this image)
+- Uploader (aka Loop phone) color changing battery indicator
+- Apple logo for COB that fills up with color from carbs
+- Trend arrow that changes color based on the delta and changes to 2 arrows for fast changing
+- BG Blood drop that changes color for high/low
+- Syringe for IOB that fills from boluses
+- Omnipod that fills based on temp basal currently running
