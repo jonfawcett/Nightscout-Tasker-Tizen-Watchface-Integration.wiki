@@ -33,7 +33,23 @@ To prevent accidentally killing the apps yourself, open App Switcher/Recent Apps
 On your watch, you will need to change your face to the Watchmaker face. Usually this is done by long-press on the watch face. While you shouldn't need any specific changes, you may also want to review the watchmaker settings in case there are other watch face functions you would like to change (such as C/F for temperature). To access this, triple tap the watch face and then tap the left arrow through each of the settings. When you are finished, tap the right arrow until you reach the watch face again.
 
 ## 4. Setting Up Tasker
-Next you will need to setup the Task and Profile in Tasker.
+Next you will need to setup the Task and Profile in Tasker. These steps can all be done on your phone.
 
 ### Task
-Head over to the Tasker folder in the files of this GitHub repository. You will need to download and import 2 files for Tasker.
+You will need to download and import  1 file for Tasker. The files are in the Code section on this repository or you can use the links below. OpenAPS users...you may be able to do simple edits to the Loop version to make it work for you.
+
+[Loop Users](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker_Loop.prf.xml)
+
+```
+To download files from the Code on GitHub using Chrome on your Phone:
+1. Click on the XML file name you wish to download
+2. Click the Raw button directly above the file content at the top left
+3. Click the Chrome 3-dots menu and then the Arrow icon at the top
+```
+
+After downloading the XML file, open Tasker and select the Tasks tab at the top. Tapping the Tasks tab again while on it, will open the menu to select Import Task. Tap the Phone icon at the bottom right to browse to your download folder and select the downloaded XML file. Accept the warning and you should now have a Nightscout Watchmaker task listed.
+
+You need to make 1 change to this task to setup your Nightscout URL. Tap on the task and then select item #2 Variable Set. You will notice the To field says "Tap here and change..." Delete the instruction text in that field and change it to your unique Heroku name. This should be https://` [JUST THIS PORTION] `.herokuapp.com
+
+After the variable is set, click the play button at the bottom. All items should receive a green dot next to them. If they don't, go back through and double check the steps above.
+
