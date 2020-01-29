@@ -46,7 +46,7 @@ In Chrome on your Phone, Long Press and select Download Link
 [Non-Loop Users Task](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker.prf.xml)
 - Task only includes BG, Trend Direction, Delta, Graph
 
-After downloading the XML file, open Tasker and select the Profiles tab at the top. Tapping the Profiles tab again while open, will open the menu to select Import Task. Tap the Phone icon at the bottom right to browse to your download folder and select the downloaded XML file. Accept the warning and you should now have a Nightscout Watchmaker profile and task listed.
+After downloading the XML file, open Tasker and select the Profiles tab at the top. Tapping the Profiles tab again while open, will open the menu to select Import Profile. Tap the Phone icon at the bottom right to browse to your download folder and select the downloaded XML file. Accept the warning and you should now have a Nightscout Watchmaker profile and task listed.
 
 You need to make 1 change to the task to setup your Nightscout URL. In the Tasks tab, tap on the task and then select item #2 Variable Set. You will notice the To field says "Tap here and change..." Delete the instruction text in that field and change it to your unique Heroku name. This should be https://` [JUST THIS PORTION] `.herokuapp.com
 
