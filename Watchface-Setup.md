@@ -11,7 +11,7 @@ I have many pre-made watchfaces you can download and begin using immediately. Re
 
 ## [Loop Gradient Rings](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-gradient-rings.watch)
 
-<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopGradientRings.jpg" width="200">
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopGradientRings.jpg" height="200">
 
 Features:
 - BG number with rotating large indicator ring (large gradient side ring)
