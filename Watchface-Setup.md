@@ -11,7 +11,7 @@ I have many pre-made watchfaces you can download and begin using immediately. Re
 
 ## [Loop Gradient Rings](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-gradient-rings.watch)
 
-<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopGradientRings.jpg" height="200">
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopGradientRings.jpg" height="250">
 
 Features:
 - BG number with rotating large indicator ring (large gradient side ring)
@@ -24,7 +24,7 @@ Features:
 
 ## [Loop Graph 1](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-graph-1.watch)
 
-<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopGraph1.jpg" width="200">
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopGraph1.jpg" height="250">
 
 Features:
 - BG number
@@ -37,7 +37,7 @@ Features:
 
 ## [Loop Icons](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/LoopIcons.watch)
 
-<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopIcons.jpg" width="200">
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopIcons.jpg" height="250">
 
 Features:
 - BG number
@@ -52,7 +52,7 @@ Features:
 
 ## [Loop Nightscout Clean](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-clean.watch)
 
-<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutClean.jpg" width="200">
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutClean.jpg" height="250">
 
 Features:
 - BG number and trend arrow with minutes since last ready and delta on opposite sides of the reading.
@@ -63,7 +63,7 @@ Features:
 
 ## [Loop Nightscout Gauges](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-gauges.watch)
 
-<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutGauges.jpg" width="200">
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutGauges.jpg" height="250">
 
 Features:
 - BG number and trend arrow
@@ -75,7 +75,7 @@ Features:
 
 ## [Loop Nightscout Large Time](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-large-time.watch)
 
-<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutLargeTime.jpg" width="200">
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutLargeTime.jpg" height="250">
 
 Features:
 - BG number with trend arrow
@@ -85,7 +85,7 @@ Features:
 
 ## [Loop Nightscout Segmented Gauges](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-segmented-gauges.watch)
 
-<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSegmentedGauges.jpg" width="200"><img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSegmentedGauges2.jpg" width="200">
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSegmentedGauges.jpg" height="250"><img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSegmentedGauges2.jpg" height="250">
 
 Features:
 - 2 Screen face to change the 4 small gauges
