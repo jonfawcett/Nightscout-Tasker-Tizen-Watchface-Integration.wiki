@@ -22,4 +22,4 @@ These control the physical location on the watch face for the graph. Unless you 
 
 - var_lowerBG, var_upperBG
 
-These control what the top and bottom bounds of the BG will be on the graph. 40 and 400 would give you the full coverage of Dexcom readings. Because my daughter is rarely over 250, I prefer to have it display a closer range 40-250 and my newer faces have correct math to place all higher readings on the top line. If you look at the 
+These control what the top and bottom bounds of the BG will be on the graph. 40 and 400 would give you the full coverage of Dexcom readings. Because my daughter is rarely over 250, I prefer to have it display a closer range 40-250 and my newer faces have correct math to place all higher readings on the top line. See the next customization section for how this works.
