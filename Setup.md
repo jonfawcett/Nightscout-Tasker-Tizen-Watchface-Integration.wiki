@@ -18,7 +18,7 @@ This link is for Samsung Galaxy watches. If someone can provide instructions and
 
 [Watchmaker Companion App](http://apps.samsung.com/gear/appDetail.as?appId=slide.watchFrenzyw)
 
-## 2. Setting Up Apps
+## 2. Configuring Apps
 
 We need to set a few things up for everything to run smoothly. Some of these instructions will vary based on your devices, but the general details are the same.
 
@@ -29,10 +29,10 @@ For the system, head to your phone settings and search for `Optimize` or `Batter
 
 To prevent accidentally killing the apps yourself, open App Switcher/Recent Apps and Lock all 3 of the same apps. This can be different based on phone, but usually it is 1) clicking the app icon and select Lock 2) Dragging the preview partially in one direction or 3) tapping a dedicated menu option near the preview
 
-## 3. Setting Up Watch
+## 3. Configuring Watch
 On your watch, you will need to change your face to the Watchmaker face. Usually this is done by long-press on the watch face. While you shouldn't need any specific changes, you may also want to review the watchmaker settings in case there are other watch face functions you would like to change (such as C/F for temperature). To access this, triple tap the watch face and then tap the left arrow through each of the settings. When you are finished, tap the right arrow until you reach the watch face again.
 
-## 4. Setting Up Tasker
+## 4. Configuring Tasker
 Next you will need to setup the Task and Profile in Tasker. These steps can all be done on your phone.
 
 ### Task
