@@ -72,3 +72,13 @@ Features:
 - Large Uploader color changing battery gauge (left side)
 - 30 Min Loop prediction BG with color changing gauge
 - Delta with color changing gauge
+
+## [Loop Nightscout Large Time](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-large-time.watch)
+
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutLargeTime.jpg" width="200">
+
+Features:
+- BG number with trend arrow
+- Graph with colors for high, low, in-range, target range line, 30 min Loop prediction (purple dot). Minutes since last reading on graph. This is clickable to run the task immediately if needed.
+- Hour changes colors based on uploader/Loop battery percentage
+- Top ring of text for IOB, COB, Temp Basal, and Override
