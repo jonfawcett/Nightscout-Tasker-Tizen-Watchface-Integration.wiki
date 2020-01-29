@@ -105,3 +105,22 @@ Screen 2
 - IOB
 - COB
 - Same Delta as screen1
+
+## [Loop Nightscout Small Gauges](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-small-gauges-copy.watch)
+
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSmallGauges.jpg" height="250"><img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSmallGauges2.jpg" height="250">
+
+This is an identical face as the other but with the segments removed to present a cleaner look
+
+## [Loop Nightscout Gauges](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-side-gauges.watch)
+
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutSideGauges.jpg" height="250">
+
+Features:
+- BG number with trend arrow to left of time
+- Delta to right of time
+- Battery and Prediction under Minute
+- Text in lower area for IOB, COB, TBR, and Override
+- Text at top for minutes since last reading
+- Color changing left gauge for BG
+- Color changing right gauge for delta
