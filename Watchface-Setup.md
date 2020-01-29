@@ -49,3 +49,26 @@ Features:
 - BG Blood drop that changes color for high/low
 - Syringe for IOB that fills from boluses
 - Omnipod that fills based on temp basal currently running
+
+## [Loop Nightscout Clean](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-clean.watch)
+
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutClean.jpg" width="200">
+
+Features:
+- BG number and trend arrow with minutes since last ready and delta on opposite sides of the reading.
+- Uploader (aka Loop phone) battery indicator
+- Temperature
+- 30 Min Loop prediction BG
+- Simple test on bottom for IOB, COB, Temp Basal, and Override
+
+## [Loop Nightscout Gauges](https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/raw/master/Watch%20Faces/loop-nightscout-gauges.watch)
+
+<img src="https://github.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/blob/master/Watch%20Faces/Images/LoopNightscoutGauges.jpg" width="200">
+
+Features:
+- BG number and trend arrow
+- Text for minutes since last reading
+- Large color-changing side gauge for BG (right side)
+- Large Uploader color changing battery gauge (left side)
+- 30 Min Loop prediction BG with color changing gauge
+- Delta with color changing gauge
