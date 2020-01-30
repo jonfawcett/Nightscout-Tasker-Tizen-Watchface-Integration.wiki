@@ -41,9 +41,12 @@ You will need to download and import  1 file for Tasker. The files are in the Co
 In Chrome on your Phone, Long Press and select Download Link
 
 [Loop Users Task](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker_Loop.prf.xml)
-- Task includes all variables described
+- Task includes all variables described and pulls the Looping variables from the devicestatus endpoint
 
-[Non-Loop Users Task](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker.prf.xml)
+[Non-Loop Users Task](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker_extended.prf.xml)
+- Task includes all variables described but pulls the extended variables from the pebble endpoint
+
+[Simplified Task](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker.prf.xml)
 - Task only includes BG, Trend Direction, Delta, Graph
 
 After downloading the XML file, open Tasker and select the Profiles tab at the top. Tapping the Profiles tab again while open, will open the menu to select Import Profile. Tap the Phone icon at the bottom right to browse to your download folder and select the downloaded XML file. Accept the warning and you should now have a Nightscout Watchmaker profile and task listed.
