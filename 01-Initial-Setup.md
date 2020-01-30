@@ -43,7 +43,7 @@ In Chrome on your Phone, Long Press and select Download Link
 [Loop Users Task](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker_Loop.prf.xml)
 - Task includes all variables described and pulls the Looping variables from the devicestatus endpoint
 
-[Non-Loop Users Task](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker_extended.prf.xml)
+[AndroidAPS and Manual Entry Users Task](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker_extended.prf.xml)
 - Task includes all variables described but pulls the extended variables from the pebble endpoint
 
 [Simplified Task](https://raw.githubusercontent.com/jonfawcett/Nightscout-Tasker-Tizen-Watchface-Integration/master/Tasker/Nightscout_Watchmaker.prf.xml)
