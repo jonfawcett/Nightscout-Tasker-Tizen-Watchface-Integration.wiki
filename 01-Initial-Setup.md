@@ -1,6 +1,6 @@
 The steps are fairly simple, but need to be followed precisely.
 
-**_If you do not currently have a Nightscout site running and fully functioning, stop here and visit http://www.nightscout.info/wiki/welcome/set-up-nightscout-using-heroku before proceeding_**
+**_If you do not currently have a Nightscout site running and fully functioning, stop here and visit https://nightscout.github.io/nightscout/new_user/ before proceeding_**
 
 ## 1. Installing Apps
 
